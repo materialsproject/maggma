@@ -20,7 +20,7 @@ try:
     from mongogrant import Client
     from mongogrant.client import check
     from mongogrant.config import Config
-except ImportError:
+except ImportError:  # pragma: no cover
     Client = None
 
 

@@ -12,7 +12,7 @@ try:
     import nbformat
     from IPython import get_ipython
     from IPython.core.interactiveshell import InteractiveShell
-except ModuleNotFoundError:
+except ModuleNotFoundError:  # pragma: no cover
     pass
 
 _BASENAME = "maggma.cli.sources"
